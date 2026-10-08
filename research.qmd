@@ -8,8 +8,6 @@ title: "Research"
 
 - **Bartlett, J. E.**, Mahrholz, G., Robertson, A., Toivo, W., Neill, H., Woods, H. & Barr, D. (2026, August 11). "Like Solving a Puzzle": Psychology Students' Experiences of Data Wrangling and Analysis. Pre-print, open data, and materials available on [PsyArXiv](https://osf.io/preprints/psyarxiv/mgyjv_v2){target="_blank"}.
 
-- Aggarwal, D., Zhang, K., & **Bartlett, J. E.** (2026, July 23). Debunking decreases mistaken causal inference: A direct replication of Irving et al. (2022). Pre-print, open data, code, and materials available on [PsyArXiv](https://osf.io/preprints/psyarxiv/am6rg_v2){target="_blank"}.
-
 - **Bartlett, J. E.** (2026, February 6). Embedding Reproducibility and Replicability in a Regression Modelling Assessment. Pre-print and supporting materials available on [PsyArXiv](https://osf.io/preprints/osf/nce4y_v4){target="_blank"}.
 
 ### 2021
@@ -19,6 +17,8 @@ title: "Research"
 ## Publications
 
 ### 2026
+
+- Aggarwal, D., Zhang, K., & **Bartlett, J. E.** (2026). Debunking decreases mistaken causal inference: A direct replication of Irving et al. (2022). *[Replication Research](https://ejournals.uni-muenster.de/replicationresearch/article/view/10085){target="_blank"}*, 2. https://doi.org/10.17879/replicationresearch-2026-10085. Open data, code, and materials available on the [OSF](https://osf.io/jpxbu/overview){target="_blank"}.
 
 - **Bartlett, J. E.**, Mahrholz, G., & Nordmann, E. (2026). Practice what you preach: Designing student assignments that advance open and reproducible science. [*Advances in Methods and Practices in Psychological Science*](https://doi.org/10.1177/25152459261425883){target="_blank"}, 9(2), 1-7, 10.1177/25152459261425883. Available open access via the journal.
 
