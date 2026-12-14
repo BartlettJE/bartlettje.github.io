@@ -56,6 +56,8 @@ The following section is an overview of conference talks I have delivered, with 
 
 ### 2026
 
+- **Bartlett, J. E.**, Pham, T., Robertson, A., & Toivo, W. Developing Reproducible Research Skills in an Introductory Research Methods Course. PSYCHTERMs Online Conference. [Slides available as a PDF](talks/Bartlett_PsychTERMs_2026.pdf){target="_blank"}.
+
 - Barr, D. **Bartlett, J. E.**, Cleland-Woods, H., Mahrholz, G., Robertson, A., Scott, H., & Toivo, W. Evaluating Psychology Students' Data Skills for Reproducible Research. BPS DART-P Conference, Lancaster. [Slides available as a PDF](talks/2026_DARTP_dataskills.pdf){target="_blank"}.
 
 - **Bartlett, J. E.**, Pham, T., Robertson, A., & Toivo, W. “Anxious, excited for the challenge”: A mixed methods time-capsule study across a quantitative research methods and statistics course. BPS DART-P Conference, Lancaster. [Slides available as a PDF](talks/2026_DARTP_diary.pdf){target="_blank"}.
